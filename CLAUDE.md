@@ -6,6 +6,8 @@
 
 Stack: C++17, Eigen3, CMake, macOS Apple Silicon.
 
+**Learning goal:** The user is learning both the math behind EKF and C++ simultaneously. Build one logical piece at a time — don't implement multiple steps in a single response. Explain the math behind each piece before or alongside the code.
+
 ## Build and run
 
 ```bash
